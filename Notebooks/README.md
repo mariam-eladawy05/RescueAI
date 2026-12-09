@@ -1,38 +1,35 @@
-# RescueAI Python Notebook
+## Final Integration and Testing
 
-## Files
-- `RescueAI.ipynb` — independently executable Python implementation and offline tests.
-- `requirements.txt` — Python dependencies.
-- `.env.example` — optional API configuration template.
+The RescueAI Python notebook supports reproducible offline execution and optional live API integration.
 
-## Run
-From the repository root:
+### Verified Functionality
 
-```powershell
-python -m pip install -r Notebooks/requirements.txt
-jupyter notebook Notebooks/RescueAI.ipynb
-```
+- All eight offline test scenarios passed.
+- Successful execution from a fresh Jupyter kernel without errors.
+- Live Google Gemini emergency classification.
+- Automatic retry handling for temporary Gemini API errors.
+- Critical emergency escalation and non-critical emergency routing.
+- Live geocoding and route matrix integration.
+- Successful route calculations for all eight fictional hospital destinations.
+- Route-based hospital ranking and alternative recommendations.
+- Location-based fallback when routing information is unavailable.
 
-Select the Python 3.13 virtual environment as the notebook kernel.
+### API Configuration
 
-## Data sources
-The notebook reads the repository's actual:
-- `Data/hospitals.csv`
-- `Data/incident_log_reviewed.csv`
+Both live API integrations are disabled by default. To enable them, configure the private `.env` file in the repository root and enable the corresponding notebook flags.
 
-The supplied repository did not contain `Data/incident_log_final.csv`; the notebook uses the reviewed log and states this explicitly.
+The tested Gemini model is `models/gemini-2.5-flash`.
 
-## Offline mode
-Offline mode is the default. It uses deterministic analysis fixtures and mock route data. These are not live Gemini or OpenRouteService outputs.
+Updated API endpoints:
 
-## Optional live APIs
-To enable optional live integrations:
-1. Copy `.env.example` to `.env` in the repository root.
-2. Add your own API keys locally.
-3. Load the environment variables in your notebook session (for example, restart the kernel after setting them).
-4. Set `USE_LIVE_GEMINI = True` or call the ORS functions explicitly.
+- Geocoding: `https://api.heigit.org/pelias/v1/search`
+- Route matrix: `https://api.heigit.org/openrouteservice/v2/matrix/driving-car`
 
-Never commit `.env`, API keys, Telegram tokens, or configured workflow exports. Verify the model name is available in your account before using live Gemini.
+### Limitations
 
-## Safety
-Educational simulation only. All hospital data and coordinates are fictional. No dispatch, medical assessment, or live hospital availability is provided.
+- Hospital records, capacities and availability are fictional.
+- Geocoding validation is restricted to Alexandria for the current demonstration.
+- Route durations are estimated driving times, not live ambulance arrival times.
+- The routing failure test simulates unavailable route information.
+- The notebook is an educational simulation and does not authorize emergency dispatch.
+- The notebook reproduces core decision and ranking logic, rather than every n8n workflow component.

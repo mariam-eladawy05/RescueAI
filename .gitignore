@@ -195,3 +195,5 @@ secrets.json
 Thumbs.db
 .gitignore.local-backup
 /Database/RescueAI - Emergency Resource Database.xlsx
+
+/Workflows/RescueAI.final.private.json

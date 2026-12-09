@@ -354,13 +354,13 @@
       "parameters": {
         "documentId": {
           "__rl": true,
-          "mode": "id",
-          "value": "REPLACE_WITH_YOUR_SHEET_ID"
+          "value": "REPLACE_WITH_SPREADSHEET_ID",
+          "mode": "id"
         },
         "sheetName": {
           "__rl": true,
-          "mode": "name",
-          "value": "Hospitals"
+          "value": "Hospitals",
+          "mode": "name"
         },
         "options": {}
       },
@@ -372,8 +372,8 @@
       ],
       "id": "ef5b54ff-b80f-4a3e-9df0-311d2803f277",
       "name": "Read Hospital Database",
-      "alwaysOutputData": true,
-      "retryOnFail": true,
+      "alwaysOutputData": false,
+      "retryOnFail": false,
       "onError": "continueErrorOutput"
     },
     {
@@ -394,13 +394,13 @@
         "operation": "append",
         "documentId": {
           "__rl": true,
-          "mode": "id",
-          "value": "REPLACE_WITH_YOUR_SHEET_ID"
+          "value": "REPLACE_WITH_SPREADSHEET_ID",
+          "mode": "id"
         },
         "sheetName": {
           "__rl": true,
-          "mode": "name",
-          "value": "Incident_Log"
+          "value": "Incident_Log",
+          "mode": "name"
         },
         "columns": {
           "mappingMode": "defineBelow",
@@ -693,7 +693,11 @@
         192
       ],
       "id": "9be168ce-8139-4d5a-ad65-616ce03bfbd0",
-      "name": "Calculate Hospital Routes"
+      "name": "Calculate Hospital Routes",
+      "alwaysOutputData": true,
+      "retryOnFail": true,
+      "maxTries": 2,
+      "onError": "continueRegularOutput"
     },
     {
       "parameters": {
@@ -1107,5 +1111,6 @@
     "binaryMode": "separate",
     "availableInMCP": false
   },
-  "nodeGroups": []
+  "nodeGroups": [],
+  "tags": []
 }

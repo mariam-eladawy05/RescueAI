@@ -139,7 +139,7 @@ The core n8n workflow, integrations, routing, hospital ranking, incident logging
 
 The notebook, academic report, presentation, demo, and final team integration are tracked separately in `PROJECT_STATUS.md`.
 
-**Final submission deadline: December 19, 2026, at 11:59 PM.**
+**Final submission deadline: December 9, 2026, at 11:59 PM.**
 
 ## Disclaimer
 

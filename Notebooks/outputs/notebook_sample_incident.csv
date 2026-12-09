@@ -1,0 +1,2 @@
+timestamp,original_report,emergency_type,urgency,location,casualties,required_resources,selected_hospital,next_action,status,simulation_mode,dispatch_allowed
+2026-12-09T15:43:43.967308+00:00,A person in Smouha has a suspected broken leg. Conscious and breathing normally.,Medical Emergency,MEDIUM,"Smouha, Alexandria",1,"Ambulance, Medical transportation",Demo Hospital A,PRESENT_RECOMMENDATION,RECOMMENDATION_READY,True,False

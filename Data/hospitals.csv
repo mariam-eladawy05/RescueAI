@@ -1,0 +1,9 @@
+hospital_id,hospital_name,area,city,trauma,cardiac,burn_unit,icu,emergency_department,available_beds,ambulance_available,status,orthopedics,latitude,longitude,coordinate_type
+H001,Demo Hospital A,Smouha,Alexandria,TRUE,TRUE,FALSE,TRUE,TRUE,5,TRUE,AVAILABLE,TRUE,31.2181,29.9512,simulated
+H002,Demo Hospital B,Sidi Gaber,Alexandria,TRUE,FALSE,TRUE,TRUE,TRUE,0,FALSE,FULL,FALSE,31.2195,29.9423,simulated
+H003,Demo Hospital C,Miami,Alexandria,FALSE,TRUE,FALSE,TRUE,TRUE,3,TRUE,AVAILABLE,TRUE,31.2692,29.9915,simulated
+H004,Demo Hospital D,Roushdy,Alexandria,TRUE,TRUE,FALSE,TRUE,TRUE,8,TRUE,AVAILABLE,TRUE,31.2331,29.9548,simulated
+H005,Demo Hospital E,Mandara,Alexandria,FALSE,FALSE,TRUE,TRUE,TRUE,4,TRUE,AVAILABLE,FALSE,31.2802,30.0185,simulated
+H006,Demo Hospital F,Sporting,Alexandria,TRUE,TRUE,TRUE,TRUE,TRUE,0,FALSE,FULL,TRUE,31.2165,29.9297,simulated
+H007,Demo Hospital G,Gleem,Alexandria,TRUE,FALSE,FALSE,TRUE,TRUE,2,TRUE,AVAILABLE,FALSE,31.2415,29.9653,simulated
+H008,Demo Hospital H,Stanley,Alexandria,TRUE,TRUE,TRUE,TRUE,TRUE,6,TRUE,AVAILABLE,TRUE,31.2358,29.9498,simulated

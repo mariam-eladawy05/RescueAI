@@ -1,0 +1,106 @@
+incident_id,timestamp,original_report,emergency_type,urgency,location,casualties,required_resources,selected_hospital,next_action,status,simulation_mode
+RES-1796504253047,2026-12-05T20:57:33.047Z,"
+A person in Smouha, Alexandria, has a suspected broken leg after falling. The patient is conscious and breathing normally. One casualty requires orthopedic treatment and medical transportation.
+",Medical Emergency,MEDIUM,"Smouha, Alexandria",1,"Medical transportation, Ambulance",Demo Hospital A,PRESENT_RECOMMENDATION,RECOMMENDATION_READY,TRUE
+RES-1796557433182,2026-12-06T11:43:53.182Z,"
+A serious car accident occurred in Smouha, Alexandria. One person is unconscious and breathing abnormally. Immediate emergency assistance is required.
+",Road Accident,CRITICAL,"Smouha, Alexandria",1,"Ambulance, Paramedics, Rescue Equipment",None,ESCALATE_TO_HUMAN,AWAITING_HUMAN_REVIEW,TRUE
+RES-1796557628390,2026-12-06T11:47:08.390Z,"
+A person in Smouha, Alexandria, has a suspected broken leg after falling. The patient is conscious and breathing normally. One casualty requires orthopedic treatment and medical transportation.
+",Medical Emergency,MEDIUM,"Smouha, Alexandria",1,"Ambulance, Medical Transportation",Demo Hospital D,PRESENT_RECOMMENDATION,RECOMMENDATION_READY,TRUE
+RES-1796557915157,2026-12-06T11:51:55.157Z,"
+A person in Smouha, Alexandria, has a suspected broken leg after falling. The patient is conscious and breathing normally. One casualty requires orthopedic treatment and medical transportation.
+",Medical Emergency,MEDIUM,"Smouha, Alexandria",1,"Ambulance, Medical Transportation",None,ESCALATE_TO_HUMAN,AWAITING_HUMAN_REVIEW,TRUE
+RES-1796564185717,2026-12-06T13:36:25.717Z,"
+A person in Smouha, Alexandria has a minor arm injury after a fall. The person is conscious, breathing normally, and needs hospital assessment.
+",Medical Emergency,LOW,"Smouha, Alexandria",1,"Medical transport, Hospital assessment",Demo Hospital A,PRESENT_RECOMMENDATION,RECOMMENDATION_READY,TRUE
+RES-1796576278015,2026-12-06T16:57:58.015Z,"
+A person in Smouha, Alexandria has a minor arm injury after a fall. The person is conscious, breathing normally, and needs hospital assessment.
+",Medical Emergency,LOW,"Smouha, Alexandria",1,"Ambulance, Medical Assessment",None,ESCALATE_TO_HUMAN,AWAITING_HUMAN_REVIEW,TRUE
+RES-1796576482076,2026-12-06T17:01:22.076Z,"
+A person in Smouha, Alexandria has a minor arm injury after a fall. The person is conscious, breathing normally, and needs hospital assessment.
+",Medical Emergency,LOW,"Smouha, Alexandria",1,"Medical Transport, Ambulance",None,ESCALATE_TO_HUMAN,AWAITING_HUMAN_REVIEW,TRUE
+RES-1796576484067,2026-12-06T17:01:24.067Z,"
+A person in Smouha, Alexandria has a minor arm injury after a fall. The person is conscious, breathing normally, and needs hospital assessment.
+",Medical Emergency,LOW,"Smouha, Alexandria",1,"Medical transport, Hospital assessment",None,ESCALATE_TO_HUMAN,AWAITING_HUMAN_REVIEW,TRUE
+RES-1796576835106,2026-12-06T17:07:15.106Z,"
+A person in Smouha, Alexandria has a minor arm injury after a fall. The person is conscious, breathing normally, and needs hospital assessment.
+",Medical Emergency,LOW,"Smouha, Alexandria",1,"Ambulance, Medical Assessment",None,ESCALATE_TO_HUMAN,AWAITING_HUMAN_REVIEW,TRUE
+RES-1796754818539,2026-12-08T18:33:38.539Z,"
+A person in Smouha, Alexandria has a minor arm injury after a fall. The person is conscious, breathing normally, and needs hospital assessment.
+",Medical Emergency,LOW,"Smouha, Alexandria",1,"Ambulance, Medical Assessment",Demo Hospital A,PRESENT_RECOMMENDATION,RECOMMENDATION_READY,TRUE
+RES-1796755249228,2026-12-08T18:40:49.228Z,"
+A person in Smouha, Alexandria has a minor arm injury after a fall. The person is conscious, breathing normally, and needs hospital assessment.
+",Medical Emergency,LOW,"Smouha, Alexandria",1,Medical Transport,Demo Hospital D,PRESENT_RECOMMENDATION,RECOMMENDATION_READY,TRUE
+RES-1796765241806,2026-12-08T21:27:21.806Z,"
+A person in Smouha, Alexandria has a minor arm injury after a fall. The person is conscious, breathing normally, and needs hospital assessment.
+",Medical Emergency,LOW,"Smouha, Alexandria",1,Medical Transport,Demo Hospital A,PRESENT_RECOMMENDATION,RECOMMENDATION_READY,TRUE
+RES-1796765935692,2026-12-08T21:38:55.692Z,"
+A person in Smouha, Alexandria has a minor arm injury after a fall. The person is conscious, breathing normally, and needs hospital assessment.
+",Medical Emergency,LOW,"Smouha, Alexandria",1,Medical transport,Demo Hospital A,PRESENT_RECOMMENDATION,RECOMMENDATION_READY,TRUE
+RES-1796766291178,2026-12-08T21:44:51.178Z,"
+A person in Smouha, Alexandria has a minor arm injury after a fall. The person is conscious, breathing normally, and needs hospital assessment.
+",Medical Emergency,LOW,"Smouha, Alexandria",1,"Medical assessment, Ambulance or transport",Demo Hospital A,PRESENT_RECOMMENDATION,RECOMMENDATION_READY,TRUE
+RES-1796767083965,2026-12-08T21:58:03.965Z,"
+A person in Smouha, Alexandria has a minor arm injury after a fall. The person is conscious, breathing normally, and needs hospital assessment.
+",Unknown,UNKNOWN,Not provided,Unknown,,None,ESCALATE_TO_HUMAN,MANUAL_REVIEW_REQUIRED,TRUE
+RES-1796767165956,2026-12-08T21:59:25.956Z,"
+A person in Smouha, Alexandria has a minor arm injury after a fall. The person is conscious, breathing normally, and needs hospital assessment.
+",Medical Emergency,LOW,"Smouha, Alexandria",1,"Ambulance, Medical Assessment",Demo Hospital A,PRESENT_RECOMMENDATION,RECOMMENDATION_READY,TRUE
+RES-1796767619298,2026-12-08T22:06:59.298Z,"
+A person in Smouha, Alexandria has a minor arm injury after a fall. The person is conscious, breathing normally, and needs hospital assessment.
+",Medical Emergency,LOW,"Smouha, Alexandria",1,"Medical transport, Hospital assessment",Demo Hospital A,PRESENT_RECOMMENDATION,RECOMMENDATION_READY,TRUE
+RES-1796767831815,2026-12-08T22:10:31.815Z,"
+A person in Smouha, Alexandria has a minor arm injury after a fall. The person is conscious, breathing normally, and needs hospital assessment.
+",Medical Emergency,LOW,"Smouha, Alexandria",1,Medical Transport,None,ESCALATE_TO_HUMAN,MANUAL_REVIEW_REQUIRED,TRUE
+RES-1796768059830,2026-12-08T22:14:19.830Z,"
+A person in Smouha, Alexandria has a minor arm injury after a fall. The person is conscious, breathing normally, and needs hospital assessment.
+",Medical Emergency,LOW,"Smouha, Alexandria",1,"Medical transport, Hospital assessment",Demo Hospital A,PRESENT_RECOMMENDATION,RECOMMENDATION_READY,TRUE
+RES-1796768091173,2026-12-08T22:14:51.173Z,"
+A person in Smouha, Alexandria has a minor arm injury after a fall. The person is conscious, breathing normally, and needs hospital assessment.
+",Medical Emergency,LOW,"Smouha, Alexandria",1,"Ambulance, Medical Assessment",Demo Hospital A,PRESENT_RECOMMENDATION,RECOMMENDATION_READY,TRUE
+RES-1796768287738,2026-12-08T22:18:07.738Z,"
+A person in Smouha, Alexandria has a minor arm injury after a fall. The person is conscious, breathing normally, and needs hospital assessment.
+",Medical Emergency,LOW,"Smouha, Alexandria",1,"Medical transport, Hospital assessment",Demo Hospital A,PRESENT_RECOMMENDATION,RECOMMENDATION_READY,TRUE
+RES-1796768412960,2026-12-08T22:20:12.960Z,"
+A person in Smouha, Alexandria has a minor arm injury after a fall. The person is conscious, breathing normally, and needs hospital assessment.
+",Medical Emergency,LOW,"Smouha, Alexandria",1,Medical Transport,Demo Hospital A,PRESENT_RECOMMENDATION,RECOMMENDATION_READY,TRUE
+RES-1796768921831,2026-12-08T22:28:41.831Z,"
+A person in Smouha, Alexandria has a minor arm injury after a fall. The person is conscious, breathing normally, and needs hospital assessment.
+",Medical Emergency,LOW,"Smouha, Alexandria",1,"Ambulance, Medical Transport",Demo Hospital A,PRESENT_RECOMMENDATION,RECOMMENDATION_READY,TRUE
+RES-1796811234794,2026-12-09T10:13:54.794Z,"
+A person in Smouha, Alexandria has a minor arm injury after a fall. The person is conscious, breathing normally, and needs hospital assessment.
+",Medical Emergency,LOW,"Smouha, Alexandria",1,"Ambulance, Medical transport",Demo Hospital A,PRESENT_RECOMMENDATION,RECOMMENDATION_READY,TRUE
+RES-1796811418545,2026-12-09T10:16:58.545Z,"
+A person in Smouha, Alexandria has a minor arm injury after a fall. The person is conscious, breathing normally, and needs hospital assessment.
+",Medical Emergency,LOW,"Smouha, Alexandria",1,Ambulance,Demo Hospital A,PRESENT_RECOMMENDATION,RECOMMENDATION_READY,TRUE
+RES-1796812935584,2026-12-09T10:42:15.584Z,"
+A person in Smouha, Alexandria has a minor arm injury after a fall. The person is conscious, breathing normally, and needs hospital assessment.
+",Medical Emergency,LOW,"Smouha, Alexandria",1,"Ambulance, Medical Assessment",Demo Hospital A,PRESENT_RECOMMENDATION,RECOMMENDATION_READY,TRUE
+RES-1796813390131,2026-12-09T10:49:50.131Z,"
+A person in Smouha, Alexandria has a minor arm injury after a fall. The person is conscious, breathing normally, and needs hospital assessment.
+",Medical Emergency,LOW,"Smouha, Alexandria",1,"Ambulance, Medical Evaluation",Demo Hospital A,PRESENT_RECOMMENDATION,RECOMMENDATION_READY,TRUE
+RES-1796814101333,2026-12-09T11:01:41.333Z,"
+A person in Roushdy, Alexandria has a minor leg injury after falling. The person is conscious, breathing normally, and needs orthopedic assessment.
+",Medical Emergency,LOW,"Roushdy, Alexandria",1,"Medical transport, Orthopedic assessment",Demo Hospital D,PRESENT_RECOMMENDATION,RECOMMENDATION_READY,TRUE
+RES-1796814768748,2026-12-09T11:12:48.748Z,"
+A person in Roushdy, Alexandria has a minor leg injury after falling. The person is conscious, breathing normally, and needs orthopedic assessment.
+",Medical Emergency,LOW,"Roushdy, Alexandria",1,"Ambulance, Orthopedic assessment",Demo Hospital A,PRESENT_RECOMMENDATION,RECOMMENDATION_READY,TRUE
+RES-1796815130061,2026-12-09T11:18:50.061Z,"
+A person in Smouha, Alexandria has a minor arm injury after a fall. The person is conscious, breathing normally, and needs orthopedic assessment.
+",Medical Emergency,LOW,"Smouha, Alexandria",1,"Orthopedic assessment, Non-critical medical transport",Demo Hospital A,PRESENT_RECOMMENDATION,RECOMMENDATION_READY,TRUE
+RES-1796816324674,2026-12-09T11:38:44.674Z,"
+A person in Smouha, Alexandria has a minor arm injury after a fall. The person is conscious, breathing normally, and needs orthopedic assessment.
+",Medical Emergency,LOW,"Smouha, Alexandria",1,"Medical transport, Orthopedic assessment",Demo Hospital A,PRESENT_RECOMMENDATION,RECOMMENDATION_READY,TRUE
+RES-1796816692226,2026-12-09T11:44:52.226Z,"
+A person in Smouha, Alexandria has a minor arm injury after a fall. The person is conscious, breathing normally, and needs orthopedic assessment.
+",Medical Emergency,LOW,"Smouha, Alexandria",1,"Medical transport, Orthopedic assessment",Demo Hospital D,PRESENT_RECOMMENDATION,RECOMMENDATION_READY,TRUE
+RES-1796817166910,2026-12-09T11:52:46.910Z,"
+A person in Smouha, Alexandria has a minor arm injury after a fall. The person is conscious, breathing normally, and needs orthopedic assessment.
+",Medical Emergency,LOW,"Smouha, Alexandria",1,"Medical evaluation, Orthopedic assessment",None,ESCALATE_TO_HUMAN,AWAITING_HUMAN_REVIEW,TRUE
+RES-1796817608206,2026-12-09T12:00:08.206Z,"
+A severe car accident occurred in Smouha, Alexandria. Two people are injured. One person is unconscious and breathing abnormally. Immediate emergency assistance is required.
+",Road Accident,CRITICAL,"Smouha, Alexandria",2,"Ambulance, Paramedics",None,ESCALATE_TO_HUMAN,AWAITING_HUMAN_REVIEW,TRUE
+RES-1796817641267,2026-12-09T12:00:41.267Z,"
+A severe car accident occurred in Smouha, Alexandria. Two people are injured. One person is unconscious and breathing abnormally. Immediate emergency assistance is required.
+",Road Accident,CRITICAL,"Smouha, Alexandria",2,"Ambulance, Paramedics, Rescue Team",None,ESCALATE_TO_HUMAN,AWAITING_HUMAN_REVIEW,TRUE

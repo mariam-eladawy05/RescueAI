@@ -1,0 +1,9 @@
+test,expected,actual,passed,evidence_type
+Normal recommendation,PRESENT_RECOMMENDATION with eligible hospital,PRESENT_RECOMMENDATION,True,OFFLINE_SIMULATION
+Critical emergency escalation,ESCALATE_TO_HUMAN,ESCALATE_TO_HUMAN,True,OFFLINE_SIMULATION
+Preferred hospital unavailable,Full hospital H002 rejected; another eligible hospital selected if available,H008,True,OFFLINE_SIMULATION
+No eligible hospital,No selected hospital; human review,ESCALATE_TO_HUMAN,True,OFFLINE_SIMULATION
+Missing location,REQUEST_LOCATION,REQUEST_LOCATION,True,OFFLINE_SIMULATION
+Incomplete information,REQUEST_EMERGENCY_DETAILS,REQUEST_EMERGENCY_DETAILS,True,OFFLINE_SIMULATION
+Invalid AI input,INVALID and ESCALATE_TO_HUMAN,INVALID/ESCALATE_TO_HUMAN,True,OFFLINE_SIMULATION
+Simulated external API failure,Caught failure and use LOCATION_FALLBACK,LOCATION_FALLBACK,True,OFFLINE_SIMULATION
